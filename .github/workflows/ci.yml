@@ -1,4 +1,4 @@
-name: Build and test
+name: testing
 
 on: [push, pull_request]
 
